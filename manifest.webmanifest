@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Rhythm Lab 多指音遊訓練所",
+  "short_name": "Rhythm Lab",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1021",
+  "theme_color": "#0b1021",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
